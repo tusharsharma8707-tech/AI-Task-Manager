@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    margin:0;
+    padding:0;
+}
+
+input, textarea, select{
+    width:300px;
+    padding:10px;
+}
+
+button{
+    padding:10px 15px;
+    cursor:pointer;
+}
